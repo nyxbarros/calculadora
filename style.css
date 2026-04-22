@@ -1,0 +1,68 @@
+* {
+    border: none;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+    background-color: #444;
+    font-size: 20px;
+}
+
+.fundo {background-color: #fff;}
+
+#calc{
+    width: 500px;
+    height: 500px;
+    border: 12px solid #444;
+    background-color: #444;
+    border-radius: 20px;
+}
+
+#tela{
+    padding: 10px;
+    height: 16%;
+    color: #ccc;
+    background-color: #222;
+    text-align: end;
+    border-radius: 15px 15px 0 0;
+    font-family: monospace;
+}
+#tudo {
+    height: 25.5px;
+    background-color: #222;
+}
+
+#atual {
+    background-color: #222;
+    font-size: 40px;
+}
+
+#botao {
+    height: 80%;
+}
+
+p {
+    height: 20%;
+}
+
+button {
+    width: 25%;
+    height: 100%;
+    line-height: 100%;
+    border: 1px solid #ccc;
+}
+
+.op{
+    background-color: rgb(207, 135, 0);
+    color: #fff;
+}
+
+.n{
+    background-color: #f8f8f8;
+    color: #888;
+}
+
+#\= {
+    width: 100%;
+    background-color: #ccc;
+    border-radius: 0 0 15px 15px;
+}
